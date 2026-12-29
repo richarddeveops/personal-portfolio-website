@@ -1,26 +1,30 @@
-# Richard Oladele — Digital Portfolio
+# Richard Oladele — Developer Portfolio
 
-A developer portfolio with selected work, capabilities, and a direct contact route.
-
-## Run locally
-
-Open `index.html` in a modern browser. No build step or package installation is required.
+A responsive portfolio with selected projects and category filtering.
 
 ## Features
 
-- Responsive, semantic HTML structure.
-- Separate CSS and JavaScript files using relative paths.
-- Build trust through concise case studies, clear skills, and contact details.
-- No backend or private credentials are required for the current demo.
+- Selected project cards with direct links
+- Category filters for web apps, commerce, and education
+- Editorial responsive layout
+- No build tools or backend
 
-## Data and limitations
+## Run locally
 
-Browser storage is local to this device and browser. Demo records and simulated checkout are clearly identified. Any live API integration is documented in the interface and must be verified before being described as live.
+Open `index.html` in a modern browser. No package installation or build step is required.
 
-## Publish with GitHub Pages
+## Technology
 
-In repository settings, enable Pages from the `main` branch and the root folder. All asset paths are relative, so the project can be hosted from a repository subpath.
+Semantic HTML, project-specific CSS, and beginner-readable vanilla JavaScript. JavaScript is limited to app logic and state; CSS owns layout and visual presentation.
 
-## License
+## Data and privacy
 
-Add a license before redistributing this project.
+App data is stored in this browser only where local storage is used. Clearing browser site data removes locally stored items.
+
+## GitHub Pages
+
+Publish the `main` branch from the repository root in GitHub Pages settings. Asset paths are relative to the repository root, so the project supports repository subpaths.
+
+## Limitations
+
+This is a front-end project. It does not require a private backend or expose credentials.
